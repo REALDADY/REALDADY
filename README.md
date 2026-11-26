@@ -8,5 +8,6 @@ I design websites and product interfaces, build the apps and APIs behind them, a
 - Company: [HAAK Solutions](https://haak-org.com/) — co-founder
 - LinkedIn: [Mohamed Amin](https://www.linkedin.com/in/mohamed-amin-jbari-223237364/)
 - Instagram: [@real3adi](https://www.instagram.com/real3adi/)
+- AI Lounge: [@real3adi](https://ai.lounge.ai/@real3adi)
 
 **Work:** websites, mobile apps, business systems, infrastructure and SAP Business One — see [real3adi.space/work](https://real3adi.space/work).
